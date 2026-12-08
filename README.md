@@ -9,4 +9,4 @@ writing.html  prose & verse
 poems.html    the poems
 ```
 
-Preview locally with `python3 -m http.server 8000`; pushing to `main` deploys via GitHub Actions.
+Preview locally with `python3 -m http.server 8000`.

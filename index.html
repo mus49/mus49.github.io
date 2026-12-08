@@ -6,150 +6,168 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Harsh Vardhan</title>
   <meta name="description"
-    content="Harsh Vardhan — M.Tech (Research) student at IIIT Delhi working on NLP, computational analysis of propaganda and persuasion, and interpretability.">
-  <link rel="stylesheet" href="style.css">
+    content="Harsh Vardhan: research master's student at IIIT Delhi working in NLP on propaganda, persuasion and how models learn. Research, essays and poems.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@400;500&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js"></script>
 </head>
 
 <body>
-  <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
-    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
-      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <circle cx="12" cy="12" r="5"></circle>
-      <line x1="12" y1="1" x2="12" y2="3"></line>
-      <line x1="12" y1="21" x2="12" y2="23"></line>
-      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-      <line x1="1" y1="12" x2="3" y2="12"></line>
-      <line x1="21" y1="12" x2="23" y2="12"></line>
-      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-    </svg>
-    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
-      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-    </svg>
-  </button>
+  <nav class="top">
+    <a class="mark" href="index.html">mus49</a>
+    <div class="sections">
+      <a href="index.html" aria-current="page">Research</a>
+      <a href="writing.html">Prose &amp; Verse</a>
+    </div>
+    <button id="theme" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle theme"></button>
+  </nav>
+
   <main>
 
-    <header>
-      <div class="header-text">
-        <h1>Harsh Vardhan</h1>
-        <p class="subtitle">M.Tech CSE (Research) &middot; <a href="https://flamenlp.in/">FLaMe.nlp Research
-            Lab</a>, IIIT Delhi</p>
-        <nav class="links">
-          <a class="icon" href="mailto:harsh25001@iiitd.ac.in" aria-label="Email" title="harsh25001@iiitd.ac.in">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-              <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"></rect>
-              <path d="M3 6.5l9 6.5 9-6.5"></path>
-            </svg>
-          </a>
+    <!-- I. The entry: the homepage, set as a dictionary headword. Prose & Verse lives in writing.html -->
+    <article id="entry" class="entry">
+      <figure class="plate">
+        <img src="portrait-sm.jpg" alt="Harsh Vardhan" width="189" height="300">
+        <figcaption><i>fig.</i> 1</figcaption>
+      </figure>
+      <div>
+        <h1>Harsh Vardhan <span class="deva" lang="hi">हर्षवर्धन</span></h1>
+        <p class="pron">/ɦəɾʃ ˈʋəɾ.d̪ʱən/ <i>n.</i></p>
+        <p class="etym">[<abbr title="Sanskrit">Skt.</abbr> <i>harṣa</i> ‘joy’ + <i>vardhana</i> ‘that which
+          increases’; lit. ‘one who increases joy’.]<br>
+          Native to Bodhgaya, now found in New Delhi, India.</p>
+        <ol class="senses">
+          <li>
+            A student researcher in natural language processing at the
+            <a href="https://flamenlp.in/">FLaMe.nlp Lab</a>, IIIT Delhi. <a class="go" href="#research">→ Research</a>
+          </li>
+          <li>
+            <span class="lab">By extension.</span> One preoccupied with how learning works, in machines and in people.
+          </li>
+          <li>
+            An essayist on random rabbitholes. <a class="go" href="writing.html">→ Prose</a>
+          </li>
+          <li>
+            <span class="lab">rarely.</span> A poet, in English and in Hindi. <a class="go" href="writing.html">→ Verse</a>
+          </li>
+        </ol>
+        <p class="xref">
+          <span class="lab">See also</span>
+          <a href="mailto:harsh25001@iiitd.ac.in" title="Email">harsh25001@iiitd.ac.in</a>
           <a href="https://github.com/mus49">GitHub</a>
           <a href="https://www.linkedin.com/in/~hvardhan/">LinkedIn</a>
           <a href="https://scholar.google.com/citations?user=9QO0UMUAAAAJ&amp;hl=en">Google Scholar</a>
-        </nav>
+        </p>
       </div>
-      <img class="portrait" src="portrait-sm.jpg" alt="Harsh Vardhan" width="200" height="200">
-    </header>
+    </article>
 
-    <section>
-      <p>
-        I'm a research master's student at IIIT Delhi, working in NLP. My thesis is on the computational
-        analysis of propaganda and persuasion.
-      </p>
-      <p>
-        More recently I've been pulled toward the interpretability side of that question: what a model's
-        internal representations encode about a construct, and how much of it survives being put into words.
-      </p>
-    </section>
-
-    <section>
-      <h2>Research interests</h2>
-      <ul class="plain">
-        <li>Computational propaganda, persuasion, and narrative framing</li>
-        <li>Interpretability and analysis of models: probing internal representations</li>
-        <li>Optimization methods for machine learning</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Publications</h2>
-      <ol class="pubs">
+    <!-- II. Research: one sūtra (aphorism) per line of work, not per paper; the bhāṣya (commentary) sits in the
+         margin and points to papers (p.ref, one per paper) by their id in the publication list below -->
+    <section id="research">
+      <h2>Research <span class="deva" lang="hi">अनुसंधान</span></h2>
+      <ol class="sutras">
         <li>
-          <span class="pub-title">Fine-grained Narrative Classification in Biased News Articles</span><br>
-          <span class="authors">Zeba Afroz, <strong>Harsh Vardhan</strong>, Pawan Bhakuni, Aanchal Punia,
-            Rajdeep Kumar, Md. Shad Akhtar</span><br>
-          <span class="venue">LREC 2026, pp. 8431&ndash;8445</span>
-          <span class="pub-links">
-            <a href="https://doi.org/10.63317/2ddvvr4zijyh">DOI</a>
-            <a href="https://arxiv.org/abs/2512.03582">arXiv</a>
-          </span>
+          <p class="sutra">Narrative is assembled, not stated.</p>
+          <div class="bhasya">
+            <p>News rarely announces its ideology; it builds one out of framing choices spread across a text. We
+              annotate those choices at the span level and benchmark models on recovering them.</p>
+            <p class="ref"><a href="#afroz2026">Fine-grained Narrative Classification in Biased News Articles</a>,
+              LREC 2026</p>
+          </div>
+        </li>
+        <li>
+          <p class="sutra">A label teaches best when it must be reasoned toward.</p>
+          <div class="bhasya">
+            <p>Instead of asking a model for a propaganda label outright, we optimise the chain of reasoning that
+              leads to it, guided by the label set itself.</p>
+            <p class="ref"><a href="#afroz2027">Reasoning for Propaganda Detection via Label-Guided CoT
+                Optimisation</a>, EACL 2027</p>
+          </div>
+        </li>
+        <li>
+          <p class="sutra">Persuasion is not one quantity; it decomposes.</p>
+          <div class="bhasya">
+            <p>Predicting how intensely a news article persuades by passing the prediction through a bottleneck of
+              five psychological concepts, so every score arrives with the reasons behind it.</p>
+            <p class="status">First-author work, under review.</p>
+          </div>
+        </li>
+        <li>
+          <p class="sutra">Intelligence may be social before it is solitary.</p>
+          <div class="bhasya">
+            <p>Multi-agent environments inspired by the Machiavellian intelligence hypothesis: small models that
+              compete, trade hints, share test cases and sometimes deceive, in a world where reputation matters.</p>
+            <p class="status">An idea in development.</p>
+          </div>
+        </li>
+        <li>
+          <p class="sutra">Learning itself is the question.</p>
+          <div class="bhasya">
+            <p>Optimisation methods for machine learning, and the larger question underneath them: how machines and
+              people learn so much from so little.</p>
+          </div>
         </li>
       </ol>
-      <p class="note">Two further papers are under review.</p>
+      <!-- Publication list: newest first; one <dt> year + <dd id="…"> per paper (the id is what sūtras link to) -->
+      <details class="pubs">
+        <summary>Publication list</summary>
+        <dl class="dated">
+          <dt>2027</dt>
+          <dd id="afroz2027">Zeba Afroz, <b>Harsh Vardhan</b>, Md. Shad Akhtar. <cite>Reasoning for Propaganda
+              Detection via Label-Guided CoT Optimisation.</cite> EACL 2027. <a
+              href="https://arxiv.org/abs/2610.17271">arXiv</a>
+            <details>
+              <summary>BibTeX</summary>
+              <button onclick="copyNext(this)">Copy</button>
+              <pre>@inproceedings{afroz2027reasoning,
+  title         = {Reasoning for Propaganda Detection via Label-Guided CoT Optimisation},
+  author        = {Afroz, Zeba and Vardhan, Harsh and Akhtar, Md. Shad},
+  booktitle     = {EACL},
+  year          = {2027},
+  eprint        = {2610.17271},
+  archivePrefix = {arXiv}
+}</pre>
+            </details>
+          </dd>
+          <dt>2026</dt>
+          <dd id="afroz2026">Zeba Afroz, <b>Harsh Vardhan</b>, Pawan Bhakuni, Aanchal Punia, Rajdeep Kumar, Md. Shad
+            Akhtar. <cite>Fine-grained Narrative Classification in Biased News Articles.</cite> LREC 2026,
+            pp. 8431–8445. <a href="https://doi.org/10.63317/2ddvvr4zijyh">DOI</a> · <a
+              href="https://arxiv.org/abs/2512.03582">arXiv</a>
+            <details>
+              <summary>BibTeX</summary>
+              <button onclick="copyNext(this)">Copy</button>
+              <pre>@inproceedings{afroz2026fine,
+  title     = {Fine-grained Narrative Classification in Biased News Articles},
+  author    = {Afroz, Zeba and Vardhan, Harsh and Bhakuni, Pawan and Punia, Aanchal and Kumar, Rajdeep and Akhtar, Md. Shad},
+  booktitle = {LREC},
+  year      = {2026},
+  pages     = {8431--8445},
+  doi       = {10.63317/2ddvvr4zijyh}
+}</pre>
+            </details>
+          </dd>
+        </dl>
+      </details>
     </section>
 
-    <section>
-      <h2>Education</h2>
-      <dl class="edu">
-        <dt>M.Tech, Computer Science &amp; Engineering (Research)</dt>
-        <dd>IIIT Delhi &middot; 2025&ndash;2027</dd>
-        <dt>B.E., Computer Science &amp; Engineering (AI/ML)</dt>
-        <dd>Chandigarh University, Mohali &middot; 2021&ndash;2025</dd>
+    <!-- III. Curriculum -->
+    <section id="curriculum">
+      <h2>Curriculum</h2>
+      <dl class="dated">
+        <dt>2025–2027</dt>
+        <dd><b>M.Tech, Computer Science &amp; Engineering (Research)</b>, IIIT Delhi. Thesis advisor: Md. Shad
+          Akhtar.</dd>
+        <dt>2021–2025</dt>
+        <dd><b>B.E., Computer Science &amp; Engineering (AI/ML)</b>, Chandigarh University, Mohali.</dd>
       </dl>
     </section>
 
-    <section>
-      <h2>Experience</h2>
-      <p class="lead-in">Teaching Assistant, IIIT Delhi</p>
-      <ul class="plain">
-        <li>Introduction to Machine Learning <span class="code">(AI201)</span></li>
-        <li>Introduction to Programming <span class="code">(CS101)</span></li>
-        <li>Probability and Statistics <span class="code">(MTH201)</span></li>
-      </ul>
-    </section>
-
-    <footer>
-      <p>Last updated August 2026.</p>
-    </footer>
+    <footer>Last revised December 2026.</footer>
 
   </main>
-
-  <script>
-    (function () {
-      const toggle = document.getElementById('theme-toggle');
-      const root = document.documentElement;
-
-      // Resolve initial theme: stored preference > OS preference > light
-      function getPreferred() {
-        const stored = localStorage.getItem('theme');
-        if (stored) return stored;
-        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      }
-
-      function apply(theme) {
-        if (theme === 'dark') {
-          root.setAttribute('data-theme', 'dark');
-        } else {
-          root.removeAttribute('data-theme');
-        }
-      }
-
-      apply(getPreferred());
-
-      toggle.addEventListener('click', function () {
-        const isDark = root.getAttribute('data-theme') === 'dark';
-        const next = isDark ? 'light' : 'dark';
-        localStorage.setItem('theme', next);
-        apply(next);
-      });
-    })();
-  </script>
 </body>
 
 </html>

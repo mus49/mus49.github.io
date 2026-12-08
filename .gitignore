@@ -1,0 +1,4 @@
+# Everything committed is deployed as-is (see .github/workflows/pages.yml)
+.DS_Store
+.drafts/
+CLAUDE.md
